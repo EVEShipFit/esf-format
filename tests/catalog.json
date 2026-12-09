@@ -1,5 +1,5 @@
 {
-  "build": 3698585,
+  "build": 3798390,
   "types": [
     {"id": 0, "name": "#System", "published": false, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.0},
     {"id": 34, "name": "Tritanium", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.01},
@@ -45,6 +45,8 @@
     {"id": 19540, "name": "High-grade Snake Alpha", "published": true, "kind": "implant", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 19739, "name": "Cruise Missile Launcher II", "published": true, "kind": "high", "active": true, "capacity": 1.35, "volume": 20.0},
     {"id": 21661, "name": "Spiked Quafe", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.1},
+    {"id": 21670, "name": "Quao Kale", "published": false, "kind": "other", "active": true, "capacity": 450.0, "volume": 96000.0},
+    {"id": 21672, "name": "Quao Kale", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 21898, "name": "Republic Fleet EMP S", "published": true, "kind": "charge", "active": false, "capacity": 0.0, "volume": 0.0025},
     {"id": 21906, "name": "Republic Fleet Fusion S", "published": true, "kind": "charge", "active": false, "capacity": 0.0, "volume": 0.0025},
     {"id": 22177, "name": "Relic Analyzer I", "published": true, "kind": "mid", "active": true, "capacity": 0.0, "volume": 5.0},
@@ -97,14 +99,12 @@
     {"id": 52833, "name": "Swarm Overmind #0102", "published": false, "kind": "other", "active": false, "capacity": 950.0, "volume": 1010000.0},
     {"id": 54165, "name": "Spiked Quafe", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 84507, "name": "Spectral Emission Slice γ", "published": false, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.1},
-    {"id": 85282, "name": "DSHR-01H Highsec Ice Storm Filament", "published": false, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.1},
     {"id": 85467, "name": "Glorified Gravid 5MN Microwarpdrive Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 85468, "name": "Glorified Decayed 5MN Microwarpdrive Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 85469, "name": "Glorified Unstable 5MN Microwarpdrive Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 85488, "name": "Glorified Decayed Damage Control Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
     {"id": 85489, "name": "Glorified Unstable Damage Control Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
-    {"id": 85491, "name": "Glorified Gravid Damage Control Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0},
-    {"id": 90703, "name": "DSHR-01H Highsec Ice Storm Filament", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 0.1}
+    {"id": 85491, "name": "Glorified Gravid Damage Control Mutaplasmid", "published": true, "kind": "other", "active": false, "capacity": 0.0, "volume": 1.0}
   ],
   "attributes": [
     {"id": 4, "name": "mass", "published": true},

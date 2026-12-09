@@ -430,7 +430,8 @@ A document holds one or more fits, each starting with its own header.
 Two documents joined together are one valid document.
 
 A container is a type in the Cargo Container, Secure Cargo Container, Audit
-Log Secure Container or Freight Container group.
+Log Secure Container or Freight Container group, or in the Deployable
+category, such as a Mobile Depot or a Mobile Siphon Unit.
 
 A Ship, Structure or container line followed by a quoted fit name is a
 reference: it places that fit where the line ends up (§5).

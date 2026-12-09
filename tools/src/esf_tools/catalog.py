@@ -10,6 +10,7 @@ CONTAINER_GROUPS = (
     "Audit Log Secure Container",
     "Freight Container",
 )
+CONTAINER_CATEGORIES = ("Deployable",)
 SLOT_EFFECTS = {
     "hiPower": Kind.HIGH,
     "medPower": Kind.MID,
@@ -135,9 +136,9 @@ class SdeCatalog:
     def _kind(self, t) -> Kind:
         if t.group_id == self._ship_modifiers:
             return Kind.MODE
-        if t.group_id in self._containers:
-            return Kind.CONTAINER
         category = self._category(t)
+        if t.group_id in self._containers or category in CONTAINER_CATEGORIES:
+            return Kind.CONTAINER
         if category in ("Module", "Structure Module"):
             for effect in self._sde.type_effects.get(t.id, ()):
                 if effect in self._slot_effects:

@@ -1,0 +1,2 @@
+spec = "6.12"
+description = "A deployable in cargo is a container: with a fit name it is a reference, without one it is empty."

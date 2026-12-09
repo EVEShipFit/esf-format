@@ -1,0 +1,2 @@
+spec = "6.12"
+description = "A type in the Deployable category is a container; its cargo is what it holds."
